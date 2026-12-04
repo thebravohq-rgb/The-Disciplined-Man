@@ -1,822 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Disciplined Man | The Bravo</title>
-
-<meta name="description" content="A practical system for men ready to stop negotiating and start following through. Discover The Disciplined Man by The Bravo.">
-
+<meta name="description" content="A practical guide to self-government for men tired of breaking their word. 137 pages, 12 chapters, instant PDF download.">
+<meta property="og:title" content="The Disciplined Man | The Bravo">
+<meta property="og:description" content="Not inspiration. A way to return the morning after you fail.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root {
-    --black: #0A0A0A;
-    --surface: #151515;
-    --white: #F4F2ED;
-    --muted: #B5B3AD;
-    --gold: #C2A36B;
-    --border: #292929;
+:root{
+  --bg:#0a0a0a;
+  --panel:#151515;
+  --line:#2a2a2a;
+  --text:#f2efe8;
+  --muted:#b3b0a8;
+  --gold:#c4a26a;
+  --gold-ink:#14110b;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--muted);
+  font-family:Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  font-size:18px;line-height:1.7;
+  padding-bottom:calc(88px + env(safe-area-inset-bottom,0px));
+  -webkit-font-smoothing:antialiased;
 }
-
-html {
-    scroll-behavior: smooth;
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section.hero{border-top:0;padding:56px 0 48px}
+h1,h2,h3{color:var(--text);margin:0;font-weight:900;letter-spacing:-.02em;line-height:1.08}
+h1{font-size:clamp(46px,13vw,76px)}
+h1 span{color:var(--gold)}
+h2{font-size:clamp(30px,8vw,42px);margin-bottom:22px}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0 0 18px}
+.kicker{display:block;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
+.lead{color:var(--text);font-size:21px;font-weight:500;line-height:1.5}
+.gold{color:var(--gold)}
+.pull{
+  border-left:3px solid var(--gold);padding:4px 0 4px 20px;margin:30px 0;
+  color:var(--text);font-size:22px;font-weight:700;line-height:1.4;
 }
-
-body {
-    background: var(--black);
-    color: var(--white);
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.7;
-    -webkit-font-smoothing: antialiased;
+.btn{
+  display:block;width:100%;text-align:center;text-decoration:none;
+  background:var(--gold);color:var(--gold-ink);
+  font-weight:900;font-size:17px;letter-spacing:.04em;text-transform:uppercase;
+  padding:20px 16px;border-radius:2px;
 }
+.btn:hover{background:#d2b37e}
+.btn:focus-visible,summary:focus-visible,.bar a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.small{display:block;text-align:center;font-size:15px;margin-top:14px;color:#8f8c85}
 
-.container {
-    width: 100%;
-    max-width: 850px;
-    margin: auto;
-    padding: 0 25px;
+/* The week */
+.week{margin:30px 0 8px;border-top:1px solid var(--line)}
+.week div{padding:18px 0;border-bottom:1px solid var(--line)}
+.week b{display:block;color:var(--gold);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.week span{display:block}
+
+/* Tools */
+.card{background:var(--panel);border:1px solid var(--line);padding:26px 24px;margin:0 0 18px}
+.card h3{color:var(--gold);margin-bottom:12px}
+.card p:last-child{margin-bottom:0}
+
+/* Chapters */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{
+  list-style:none;cursor:pointer;display:flex;gap:18px;align-items:baseline;
+  padding:18px 0;color:var(--text);font-weight:700;font-size:19px;line-height:1.3;
 }
+summary::-webkit-details-marker{display:none}
+summary .n{color:var(--gold);font-weight:700;font-size:16px;min-width:26px}
+summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:24px;font-weight:400;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{margin:0 0 20px 44px;font-size:17px}
 
-section {
-    padding: 85px 0;
-    border-bottom: 1px solid var(--border);
+/* For / not for */
+.two{display:grid;gap:18px;margin-top:8px}
+.two ul{list-style:none;margin:0;padding:0}
+.two li{padding:14px 0;border-top:1px solid var(--line);font-size:17px}
+.two li:first-child{border-top:0;padding-top:0}
+
+/* Included */
+.incl{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--line)}
+.incl li{padding:15px 0 15px 34px;border-bottom:1px solid var(--line);position:relative;font-size:17px}
+.incl li::before{content:"\2713";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+.final{text-align:center}
+.final .lead{margin-bottom:26px}
+footer{padding:36px 0 48px;text-align:center;font-size:14px;color:#6f6c66;border-top:1px solid var(--line)}
+
+/* Sticky bar */
+.bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:10;
+  background:rgba(10,10,10,.96);border-top:1px solid var(--line);
+  padding:12px 22px calc(12px + env(safe-area-inset-bottom,0px));
+  transform:translateY(110%);transition:transform .25s ease;
 }
-
-.eyebrow {
-    color: var(--gold);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-bottom: 22px;
-}
-
-h1, h2, h3 {
-    line-height: 1.15;
-    letter-spacing: -1px;
-}
-
-h1 {
-    font-size: clamp(46px, 8vw, 76px);
-    font-weight: 800;
-    margin-bottom: 24px;
-}
-
-h2 {
-    font-size: clamp(32px, 6vw, 47px);
-    font-weight: 800;
-    margin-bottom: 25px;
-}
-
-h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-p {
-    color: var(--muted);
-    font-size: 17px;
-    margin-bottom: 20px;
-}
-
-strong {
-    color: var(--white);
-}
-
-.gold {
-    color: var(--gold);
-}
-
-.hero {
-    min-height: 90vh;
-    display: flex;
-    align-items: center;
-    padding: 85px 0;
-}
-
-.hero-content {
-    max-width: 760px;
-}
-
-.hero-subtitle {
-    color: var(--white);
-    font-size: clamp(20px, 3vw, 25px);
-    font-weight: 700;
-    margin-bottom: 22px;
-}
-
-.positioning {
-    color: var(--gold);
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 25px;
-}
-
-.hero-description {
-    max-width: 660px;
-}
-
-.button {
-    display: inline-block;
-    background: var(--gold);
-    color: #111;
-    text-decoration: none;
-    padding: 17px 28px;
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: .3px;
-    margin-top: 12px;
-    transition: .2s ease;
-}
-
-.button:hover {
-    background: transparent;
-    color: var(--gold);
-    outline: 1px solid var(--gold);
-}
-
-.trust-line {
-    color: #888;
-    font-size: 12px;
-    margin-top: 15px;
-}
-
-.cycle {
-    margin-top: 35px;
-    border-top: 1px solid var(--border);
-}
-
-.cycle-item {
-    display: grid;
-    grid-template-columns: 175px 1fr;
-    gap: 25px;
-    padding: 25px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.cycle-time {
-    color: var(--gold);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-}
-
-.cycle-item p {
-    margin: 0;
-    font-size: 16px;
-}
-
-.statement {
-    border-left: 2px solid var(--gold);
-    padding: 8px 0 8px 22px;
-    margin: 30px 0;
-}
-
-.statement p {
-    color: var(--white);
-    font-size: 21px;
-    font-weight: 600;
-    margin: 0;
-}
-
-.system-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
-    margin-top: 35px;
-}
-
-.system-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 27px;
-}
-
-.system-card h3 {
-    color: var(--gold);
-}
-
-.system-card p {
-    font-size: 15px;
-    margin-bottom: 12px;
-}
-
-.system-card p:last-child {
-    margin-bottom: 0;
-}
-
-.chapter-list {
-    margin-top: 30px;
-}
-
-.chapter {
-    display: grid;
-    grid-template-columns: 45px 1fr;
-    gap: 15px;
-    padding: 20px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.chapter-number {
-    color: var(--gold);
-    font-weight: 700;
-    font-size: 14px;
-}
-
-.chapter h3 {
-    margin-bottom: 6px;
-}
-
-.chapter p {
-    font-size: 15px;
-    margin: 0;
-}
-
-.audience-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
-    margin-top: 30px;
-}
-
-.audience-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    padding: 25px;
-}
-
-.audience-card h3 {
-    color: var(--gold);
-    margin-bottom: 15px;
-}
-
-.audience-card ul {
-    list-style: none;
-}
-
-.audience-card li {
-    color: var(--muted);
-    font-size: 15px;
-    padding: 11px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.audience-card li:last-child {
-    border-bottom: none;
-}
-
-.included-list {
-    list-style: none;
-    margin: 25px 0;
-}
-
-.included-list li {
-    color: var(--muted);
-    font-size: 16px;
-    padding: 11px 0;
-    border-bottom: 1px solid var(--border);
-}
-
-.included-list li::before {
-    content: "✓";
-    color: var(--gold);
-    font-weight: bold;
-    margin-right: 12px;
-}
-
-.final {
-    text-align: center;
-    padding: 100px 0;
-    border-bottom: none;
-}
-
-.final h2 {
-    max-width: 650px;
-    margin: 0 auto 25px;
-}
-
-.final p {
-    max-width: 620px;
-    margin: 0 auto 20px;
-}
-
-footer {
-    border-top: 1px solid var(--border);
-    text-align: center;
-    padding: 30px 0;
-    color: #777;
-    font-size: 11px;
-    letter-spacing: 4px;
-}
-
-@media(max-width: 650px) {
-    .container {
-        padding: 0 21px;
-    }
-
-    section {
-        padding: 65px 0;
-    }
-
-    .hero {
-        min-height: auto;
-        padding: 85px 0;
-    }
-
-    .cycle-item {
-        grid-template-columns: 1fr;
-        gap: 7px;
-    }
-
-    .system-grid,
-    .audience-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .statement p {
-        font-size: 18px;
-    }
-
-    .button {
-        width: 100%;
-        text-align: center;
-    }
+.bar.show{transform:none}
+.bar a{max-width:680px;margin:0 auto;padding:16px}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}html{scroll-behavior:auto}}
+@media (min-width:700px){
+  .two{grid-template-columns:1fr 1fr}
+  body{font-size:19px}
 }
 </style>
 </head>
-
 <body>
 
-<div class="container">
-
-<!-- HERO SECTION -->
-
-<header class="hero">
-    <div class="hero-content">
-
-        <div class="eyebrow">THE BRAVO PRESENTS</div>
-
-        <h1>
-            How to stop<br>
-            <span class="gold">starting over.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-            You don't lack motivation. You lack discipline.
-        </p>
-
-        <p class="positioning">
-            A practical system for men ready to stop negotiating and start following through.
-        </p>
-
-        <p class="hero-description">
-            Most men don't fail because they don't know what to do.
-            They fail because they keep breaking promises to themselves.
-            They know what needs to change, but struggle to follow through
-            when the excitement wears off.
-        </p>
-
-        <a href="https://thebrav0.gumroad.com/l/lfwxxs" class="button">
-            GET THE BOOK NOW — $10
-        </a>
-
-        <div class="trust-line">
-            Instant PDF Download &nbsp;|&nbsp; Read on Any Device
-        </div>
-
-    </div>
-</header>
-
 <main>
-
-<!-- THE PAIN SECTION -->
-
-<section>
-    <div class="eyebrow">THE PATTERN</div>
-
-    <h2>You know this cycle.</h2>
-
-    <p>
-        You've probably lived through it more times than you can count.
-        Every new week feels like another opportunity to finally get
-        yourself together.
-    </p>
-
-    <div class="cycle">
-
-        <div class="cycle-item">
-            <div class="cycle-time">Sunday Night</div>
-            <p>
-                You make a serious plan. You decide what time you'll wake up,
-                what you'll work on and which habits you're finally going to build.
-                This week will be different.
-            </p>
-        </div>
-
-        <div class="cycle-item">
-            <div class="cycle-time">Monday – Tuesday</div>
-            <p>
-                You start strong. You wake up earlier, get some work done
-                and feel focused. For a moment, it looks like you're finally
-                getting somewhere.
-            </p>
-        </div>
-
-        <div class="cycle-item">
-            <div class="cycle-time">Wednesday – Thursday</div>
-            <p>
-                Life happens. You get tired. Your schedule changes.
-                You spend longer on your phone than you intended.
-                One missed commitment becomes two.
-            </p>
-        </div>
-
-        <div class="cycle-item">
-            <div class="cycle-time">Friday – Sunday</div>
-            <p>
-                You're back to wasting time, sleeping late and postponing
-                everything. You tell yourself you'll get serious next week.
-                Then the same cycle begins again.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="statement">
-        <p>
-            Every time you start over, you trust yourself a little less.
-        </p>
-    </div>
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">The Bravo presents</span>
+    <h1>How to stop <span>starting over.</span></h1>
+    <p class="lead" style="margin-top:26px">Most men don't fail because they don't know what to do. They fail because they keep breaking promises to themselves.</p>
+    <p>I said tomorrow for a year. Then I built a system and kept my word for 90 days straight. This is that system.</p>
+    <a class="btn" id="cta-top" href="https://thebrav0.gumroad.com/l/lfwxxs">Get The Disciplined Man &mdash; $10</a>
+    <span class="small">137-page PDF &middot; Instant download &middot; Read on any device</span>
+  </div>
 </section>
 
-<!-- THE PROBLEM SECTION -->
+<section>
+  <div class="wrap">
+    <span class="kicker">The pattern</span>
+    <h2>You know this week.</h2>
+    <div class="week">
+      <div><b>Sunday night</b><span>You make a serious plan. What time you'll wake up, what you'll work on, which habits you're finally building. This week will be different.</span></div>
+      <div><b>Monday to Tuesday</b><span>You start strong. You wake up earlier, get work done and feel focused.</span></div>
+      <div><b>Wednesday to Thursday</b><span>You get tired. Your schedule changes. You spend longer on your phone than you intended. One missed commitment becomes two.</span></div>
+      <div><b>Friday to Sunday</b><span>You're back to sleeping late and postponing everything. You tell yourself you'll get serious next week.</span></div>
+    </div>
+    <p class="pull">Every time you start over, you trust yourself a little less.</p>
+  </div>
+</section>
 
 <section>
-    <div class="eyebrow">THE REAL PROBLEM</div>
-
+  <div class="wrap">
+    <span class="kicker">The real problem</span>
     <h2>It's not a motivation problem. It's a trust problem.</h2>
-
-    <p>
-        Think about the promises you've made to yourself recently.
-    </p>
-
-    <p>
-        Getting out of bed when the alarm rings. Finishing the work
-        you've been postponing. Putting your phone away when you need
-        to concentrate. Following your routine even when the day
-        doesn't go according to plan.
-    </p>
-
-    <p>
-        You make these promises because you genuinely want to improve.
-        But when the moment comes to follow through, you negotiate.
-        You delay. You make an exception.
-    </p>
-
-    <p>
-        Discipline is learning to keep your commitments even when
-        you don't feel like it. It's doing what you said you would do
-        when nobody is checking on you.
-    </p>
-
-    <p>
-        When you repeatedly abandon your own commitments, it becomes
-        easier to dismiss the next one.
-    </p>
-
-    <div class="statement">
-        <p>
-            You cannot keep telling yourself things will change while
-            repeating the same decisions every week.
-        </p>
-    </div>
-
-    <p>
-        You need a practical way to take control of your behaviour
-        and build habits you can maintain.
-    </p>
+    <p>You make promises because you genuinely want to improve. Getting out of bed when the alarm rings. Finishing the work you've been postponing. Putting your phone away when you need to concentrate.</p>
+    <p>But when the moment comes, you negotiate. You delay. You make an exception.</p>
+    <p>Discipline is doing what you said you would do when nobody is checking on you. When you repeatedly abandon your own commitments, it becomes easier to dismiss the next one.</p>
+    <p class="pull">You cannot keep telling yourself things will change while repeating the same decisions every week.</p>
+  </div>
 </section>
 
-<!-- INTRODUCING THE BOOK -->
-
 <section>
-    <div class="eyebrow">THE SOLUTION</div>
-
+  <div class="wrap">
+    <span class="kicker">The solution</span>
     <h2>Meet The Disciplined Man.</h2>
+    <p class="lead gold" style="font-weight:700">A Practical Guide to Self-Government</p>
+    <p>Not inspiration. A practical framework for taking responsibility for your behaviour, directing your attention, building better habits and keeping your commitments.</p>
+    <p style="margin-bottom:34px">It's built for the days when the excitement is gone, which is when most plans die.</p>
 
-    <h3 class="gold">A Practical Guide to Self-Government</h3>
-
-    <p>
-        The Disciplined Man was created for men who are tired of knowing
-        what they should do but struggling to follow through.
-    </p>
-
-    <p>
-        It gives you a practical framework for taking responsibility
-        for your behaviour, directing your attention, building better
-        habits and keeping your commitments.
-    </p>
-
-    <p>
-        You'll work through the everyday areas where discipline matters:
-        how you start your morning, how you handle distractions, how you
-        organise your environment, how you manage your money and what
-        you do when your plans fall apart.
-    </p>
-
-    <p>
-        The aim is to help you stop depending on temporary motivation
-        and start building habits and standards you can actually maintain.
-    </p>
+    <div class="card">
+      <h3>The Floor System</h3>
+      <p>Set a normal target for the work you want to complete, then establish a smaller minimum you can maintain on difficult days.</p>
+      <p>If your study target is one hour, your minimum might be 15 minutes. You still do the work, even when you cannot manage your full target.</p>
+    </div>
+    <div class="card">
+      <h3>The Worst Day Protocol</h3>
+      <p>What happens when your schedule falls apart and you cannot complete everything you planned?</p>
+      <p>Learn to pause, identify what matters most, reduce your workload and maintain realistic minimums. Instead of abandoning the day, you recover, reset and return to your responsibilities.</p>
+    </div>
+    <div class="card">
+      <h3>The 30-Day Proof</h3>
+      <p>A structured challenge to help you put the lessons into practice, so the book ends with evidence that you can keep your word.</p>
+    </div>
+  </div>
 </section>
 
-<!-- PRACTICAL SYSTEMS -->
-
 <section>
-    <div class="eyebrow">PRACTICAL TOOLS</div>
+  <div class="wrap">
+    <span class="kicker">Inside the book</span>
+    <h2>12 chapters. One practical approach.</h2>
+    <p style="margin-bottom:28px">Each chapter covers an area of daily life where your decisions shape your behaviour. Tap a chapter to see what it covers.</p>
 
-    <h2>What happens when your discipline gets tested?</h2>
-
-    <p>
-        Making plans is easy when everything is going well.
-        The difficult part is following through when you're tired,
-        distracted or dealing with an unexpected problem.
-    </p>
-
-    <p>
-        That's why the book introduces practical systems for handling
-        difficult days instead of abandoning your progress.
-    </p>
-
-    <div class="system-grid">
-
-        <div class="system-card">
-            <h3>The Floor System</h3>
-
-            <p>
-                Set a normal target for the work you want to complete,
-                then establish a smaller minimum you can maintain
-                on difficult days.
-            </p>
-
-            <p>
-                For example, if your study target is one hour,
-                your minimum might be 15 minutes when the day becomes difficult.
-            </p>
-
-            <p>
-                You still do the work, even when you cannot manage
-                your full target.
-            </p>
-        </div>
-
-        <div class="system-card">
-            <h3>The Worst Day Protocol</h3>
-
-            <p>
-                What happens when your schedule falls apart and you
-                cannot complete everything you planned?
-            </p>
-
-            <p>
-                Learn to pause, identify what matters most, reduce
-                your workload and maintain realistic minimums.
-            </p>
-
-            <p>
-                Instead of abandoning the day, you recover, reset
-                and return to your responsibilities.
-            </p>
-        </div>
-
-    </div>
+    <details><summary><span class="n">01</span>The Foundation</summary><p>Understand discipline and begin taking responsibility for your daily choices.</p></details>
+    <details><summary><span class="n">02</span>Morning Mastery</summary><p>Build a morning routine that gives your day structure and direction.</p></details>
+    <details><summary><span class="n">03</span>Controlling Your Mind</summary><p>Work on directing your thoughts instead of letting every passing feeling control your decisions.</p></details>
+    <details><summary><span class="n">04</span>Building Unbreakable Habits</summary><p>Use the Floor System to maintain progress when your normal routine becomes difficult.</p></details>
+    <details><summary><span class="n">05</span>Silence and Solitude</summary><p>Make room for reflection and learn to spend time without constant stimulation.</p></details>
+    <details><summary><span class="n">06</span>Physical Discipline</summary><p>Build consistent habits around exercise, sleep and taking care of your body.</p></details>
+    <details><summary><span class="n">07</span>The Code</summary><p>Establish personal standards that guide your everyday decisions.</p></details>
+    <details><summary><span class="n">08</span>Controlling Your Attention</summary><p>Recognise distractions and take greater control of how you use your attention.</p></details>
+    <details><summary><span class="n">09</span>Environment and Your Circle</summary><p>Examine how your surroundings and relationships influence your behaviour.</p></details>
+    <details><summary><span class="n">10</span>Night Discipline</summary><p>Build an evening routine that helps you close the day and prepare for tomorrow.</p></details>
+    <details><summary><span class="n">11</span>Money and Self-Government</summary><p>Apply self-control to spending decisions and the way you handle money.</p></details>
+    <details><summary><span class="n">12</span>The Worst Day Protocol</summary><p>Learn how to respond when things go wrong without abandoning your responsibilities.</p></details>
+  </div>
 </section>
 
-<!-- WHAT'S INSIDE -->
-
 <section>
-    <div class="eyebrow">INSIDE THE BOOK</div>
-
-    <h2>12 chapters. One practical approach to self-government.</h2>
-
-    <p>
-        The book takes you through the different areas of your life
-        where your daily decisions shape your behaviour.
-    </p>
-
-    <div class="chapter-list">
-
-        <div class="chapter">
-            <div class="chapter-number">01</div>
-            <div>
-                <h3>The Foundation</h3>
-                <p>Understand discipline and begin taking responsibility for your daily choices.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">02</div>
-            <div>
-                <h3>Morning Mastery</h3>
-                <p>Build a morning routine that gives your day structure and direction.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">03</div>
-            <div>
-                <h3>Controlling Your Mind</h3>
-                <p>Work on directing your thoughts instead of letting every passing feeling control your decisions.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">04</div>
-            <div>
-                <h3>Building Unbreakable Habits</h3>
-                <p>Use the Floor System to maintain progress when your normal routine becomes difficult.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">05</div>
-            <div>
-                <h3>Silence and Solitude</h3>
-                <p>Make room for reflection and learn to spend time without constant stimulation.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">06</div>
-            <div>
-                <h3>Physical Discipline</h3>
-                <p>Build consistent habits around exercise, sleep and taking care of your body.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">07</div>
-            <div>
-                <h3>The Code</h3>
-                <p>Establish personal standards that guide your everyday decisions.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">08</div>
-            <div>
-                <h3>Controlling Your Attention</h3>
-                <p>Recognise distractions and take greater control of how you use your attention.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">09</div>
-            <div>
-                <h3>Environment and Your Circle</h3>
-                <p>Examine how your surroundings and relationships influence your behaviour.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">10</div>
-            <div>
-                <h3>Night Discipline</h3>
-                <p>Build an evening routine that helps you close the day and prepare for tomorrow.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">11</div>
-            <div>
-                <h3>Money and Self-Government</h3>
-                <p>Apply self-control to spending decisions and the way you handle money.</p>
-            </div>
-        </div>
-
-        <div class="chapter">
-            <div class="chapter-number">12</div>
-            <div>
-                <h3>The Worst Day Protocol</h3>
-                <p>Learn how to respond when things go wrong without abandoning your responsibilities.</p>
-            </div>
-        </div>
-
-    </div>
-
-    <div class="statement">
-        <p>
-            The book also includes the 30-Day Proof: a structured challenge
-            to help you put the lessons into practice.
-        </p>
-    </div>
-</section>
-
-<!-- WHO THIS IS FOR -->
-
-<section>
-    <div class="eyebrow">IS THIS FOR YOU?</div>
-
+  <div class="wrap">
+    <span class="kicker">Is this for you?</span>
     <h2>Know what you're getting into.</h2>
-
-    <div class="audience-grid">
-
-        <div class="audience-card">
-            <h3>This is for you if:</h3>
-
-            <ul>
-                <li>You're tired of making plans and abandoning them.</li>
-                <li>You want a practical approach to building discipline.</li>
-                <li>You struggle to maintain routines when life gets difficult.</li>
-                <li>You want better control over your time and attention.</li>
-                <li>You're ready to put the lessons into practice.</li>
-            </ul>
-        </div>
-
-        <div class="audience-card">
-            <h3>This is not for you if:</h3>
-
-            <ul>
-                <li>You only want motivational quotes.</li>
-                <li>You expect a book to change your habits without effort.</li>
-                <li>You're looking for a magic trick or overnight transformation.</li>
-                <li>You're unwilling to examine the decisions you keep repeating.</li>
-            </ul>
-        </div>
-
+    <div class="two">
+      <div class="card">
+        <h3>This is for you if:</h3>
+        <ul>
+          <li>You're tired of making plans and abandoning them.</li>
+          <li>You want a practical approach to building discipline.</li>
+          <li>You struggle to maintain routines when life gets difficult.</li>
+          <li>You want better control over your time and attention.</li>
+          <li>You're ready to put the lessons into practice.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>This is not for you if:</h3>
+        <ul>
+          <li>You only want motivational quotes.</li>
+          <li>You expect a book to change your habits without effort.</li>
+          <li>You're looking for a magic trick or overnight transformation.</li>
+          <li>You're unwilling to examine the decisions you keep repeating.</li>
+        </ul>
+      </div>
     </div>
+  </div>
 </section>
-
-<!-- WHAT YOU GET -->
 
 <section>
-    <div class="eyebrow">YOUR PURCHASE</div>
-
+  <div class="wrap">
+    <span class="kicker">Your purchase</span>
     <h2>Everything included in your copy.</h2>
-
-    <ul class="included-list">
-        <li>Complete 137-page digital guide.</li>
-        <li>12 chapters covering practical areas of self-government.</li>
-        <li>The Floor System for maintaining habits on difficult days.</li>
-        <li>The Worst Day Protocol for handling days that go off track.</li>
-        <li>The 30-Day Proof challenge.</li>
-        <li>PDF format for your phone, tablet or computer.</li>
-        <li>Instant digital access after purchase through Gumroad.</li>
+    <ul class="incl">
+      <li>Complete 137-page digital guide.</li>
+      <li>12 chapters covering practical areas of self-government.</li>
+      <li>The Floor System for maintaining habits on difficult days.</li>
+      <li>The Worst Day Protocol for handling days that go off track.</li>
+      <li>The 30-Day Proof challenge.</li>
+      <li>PDF format for your phone, tablet or computer, with instant access after purchase through Gumroad.</li>
     </ul>
-
-    <p>
-        One complete guide. Practical systems. A clear place to start.
-    </p>
+  </div>
 </section>
 
-<!-- FINAL CTA -->
-
-<section class="final">
-    <div class="eyebrow">YOUR NEXT MOVE</div>
-
+<section class="final" id="final">
+  <div class="wrap">
+    <span class="kicker">Your next move</span>
     <h2>How long are you going to keep starting over?</h2>
-
-    <p>
-        Think about the commitments you've abandoned.
-        The routines you keep postponing. The time you've lost
-        to distractions. The plans you've made and forgotten.
-    </p>
-
-    <p>
-        You don't have to change everything overnight.
-        But you do have to start taking your own commitments seriously.
-    </p>
-
-    <p>
-        <strong>
-            Stop negotiating with yourself. Start building a system
-            you can follow.
-        </strong>
-    </p>
-
-    <a href="https://thebrav0.gumroad.com/l/lfwxxs" class="button">
-        GET THE DISCIPLINED MAN — $10
-    </a>
-
-    <div class="trust-line">
-        Instant PDF Download &nbsp;|&nbsp; Read on Any Device
-    </div>
+    <p>You don't have to change everything overnight. But you do have to start taking your own commitments seriously.</p>
+    <p class="lead">Stop negotiating with yourself. Start building a system you can follow.</p>
+    <a class="btn" href="https://thebrav0.gumroad.com/l/lfwxxs">Get The Disciplined Man &mdash; $10</a>
+    <span class="small">Instant PDF download &middot; Read on any device</span>
+  </div>
 </section>
-
 </main>
 
-<footer>
-    THE BRAVO
-</footer>
+<footer>The Bravo &middot; @thebravohq</footer>
 
+<div class="bar" id="bar" aria-hidden="true">
+  <a class="btn" href="https://thebrav0.gumroad.com/l/lfwxxs" tabindex="-1">Get The Disciplined Man &mdash; $10</a>
 </div>
 
+<script>
+(function(){
+  var bar=document.getElementById('bar'),top=document.getElementById('cta-top'),fin=document.getElementById('final');
+  if(!('IntersectionObserver' in window)||!bar||!top||!fin){return;}
+  var topSeen=false,topVisible=true,finVisible=false;
+  function update(){
+    var show=topSeen&&!topVisible&&!finVisible;
+    bar.classList.toggle('show',show);
+    bar.setAttribute('aria-hidden',show?'false':'true');
+    bar.querySelector('a').tabIndex=show?0:-1;
+  }
+  new IntersectionObserver(function(e){
+    topVisible=e[0].isIntersecting;
+    if(topVisible){topSeen=true;}
+    update();
+  }).observe(top);
+  new IntersectionObserver(function(e){
+    finVisible=e[0].isIntersecting;
+    update();
+  }).observe(fin);
+})();
+</script>
 </body>
-</html>
+                          </html>
+                          
