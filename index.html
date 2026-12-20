@@ -36,13 +36,7 @@ h1{font:clamp(3.1rem,7vw,6.1rem)/.98 var(--serif);letter-spacing:-.045em;margin:
 .text-link{color:var(--muted);font-size:.85rem;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}
 .book-stage{min-height:470px;display:flex;align-items:center;justify-content:center;position:relative}
 .book-glow{position:absolute;width:85%;height:70%;background:radial-gradient(ellipse,rgba(182,154,102,.19),transparent 68%);filter:blur(12px)}
-.book{position:relative;width:min(300px,75%);aspect-ratio: .69;background:linear-gradient(115deg,#292823,#11110f 48%,#24221c);border:1px solid #5c4d32;box-shadow:22px 25px 45px rgba(0,0,0,.55),inset 7px 0 12px rgba(255,255,255,.035);padding:30px 25px;display:flex;flex-direction:column;justify-content:space-between;transform:perspective(900px) rotateY(-9deg) rotateZ(-1deg)}
-.book:before{content:"";position:absolute;left:-12px;top:5px;bottom:5px;width:12px;background:linear-gradient(90deg,#5b4c31,#211f19);transform:skewY(-1deg);border:1px solid #4a3e2b}
-.book-top{font-size:.55rem;letter-spacing:.23em;color:var(--brass-light);text-align:center}
-.book-title{font:clamp(2rem,4vw,2.75rem)/.98 var(--serif);letter-spacing:-.035em;text-align:center;color:#f5f0e5}
-.book-rule{width:48px;height:1px;background:var(--brass);margin:18px auto}
-.book-sub{font:1rem/1.35 var(--serif);text-align:center;color:#d1c5a9}
-.book-bottom{text-align:center;font-size:.55rem;letter-spacing:.2em;color:var(--brass-light)}
+.book-img{position:relative;width:min(340px,78%);height:auto;border-radius:4px;box-shadow:22px 25px 45px rgba(0,0,0,.55);transform:perspective(900px) rotateY(-9deg) rotateZ(-1deg)}
 .section{padding:88px 0}
 .section-light{background:var(--paper);color:#22211d}
 .section-light .eyebrow{color:#927744}
@@ -53,7 +47,7 @@ h1{font:clamp(3.1rem,7vw,6.1rem)/.98 var(--serif);letter-spacing:-.045em;margin:
 .problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .problem-list{border-top:1px solid rgba(182,154,102,.35)}
 .problem-item{padding:19px 0;border-bottom:1px solid rgba(182,154,102,.25);color:#d8d2c7}
-.problem-item:before{content:"—";color:var(--brass);margin-right:12px}
+.problem-item:before{content:"\2014";color:var(--brass);margin-right:12px}
 .quote{font:clamp(1.6rem,3vw,2.35rem)/1.25 var(--serif);color:var(--white);border-left:2px solid var(--brass);padding:8px 0 8px 25px;margin:22px 0}
 .system-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:38px}
 .system-card{padding:30px;border:1px solid rgba(182,154,102,.35);background:#191916;min-height:225px}
@@ -88,7 +82,7 @@ footer{padding:26px 0 100px;border-top:1px solid var(--line);color:#89847a;font-
  .wrap{width:min(100% - 34px,var(--max))}
  header{height:66px}.nav-note{display:none}
  .hero{padding:60px 0 55px}.hero-grid,.problem-grid,.inside-grid,.proof-grid{grid-template-columns:1fr;gap:35px}
- .book-stage{min-height:370px;order:-1}.book{width:225px}
+ .book-stage{min-height:370px;order:-1}.book-img{width:230px}
  .section{padding:68px 0}.system-grid{grid-template-columns:1fr}
  .inside-list{columns:1}.proof-band{padding:58px 0}
  .proof-mark{font-size:5rem}.final{padding:72px 0 110px}
@@ -103,7 +97,6 @@ footer{padding:26px 0 100px;border-top:1px solid var(--line);color:#89847a;font-
     <div class="nav-note">Wisdom for the work of becoming</div>
   </div>
 </header>
-
 <main id="top">
 <section class="hero">
   <div class="wrap hero-grid">
@@ -117,139 +110,6 @@ footer{padding:26px 0 100px;border-top:1px solid var(--line);color:#89847a;font-
         <a class="text-link" href="#inside">Explore what's inside</a>
       </div>
     </div>
-    <div class="book-stage" aria-label="Illustrated book cover mockup">
+    <div class="book-stage" aria-label="Book cover">
       <div class="book-glow"></div>
-      <div class="book">
-        <div class="book-top">THE BRAVO</div>
-        <div>
-          <div class="book-title">THE<br>DISCIPLINED<br>MAN</div>
-          <div class="book-rule"></div>
-          <div class="book-sub">A Practical Guide to<br>Self-Government</div>
-        </div>
-        <div class="book-bottom">KEEP YOUR WORD TO YOURSELF</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-light">
-  <div class="wrap problem-grid">
-    <div>
-      <div class="eyebrow">The real difficulty</div>
-      <h2>Knowing what to do is one thing. Doing it consistently is another.</h2>
-      <p class="lead">You make a plan. You start with good intentions. Then a difficult day arrives, your routine slips, and the promise you made to yourself becomes easy to renegotiate.</p>
-    </div>
-    <div>
-      <div class="quote">Discipline is keeping your word to yourself.</div>
-      <div class="problem-list">
-        <div class="problem-item">You keep postponing what matters.</div>
-        <div class="problem-item">One missed day becomes several.</div>
-        <div class="problem-item">You depend on motivation to keep going.</div>
-        <div class="problem-item">You know the standard, but struggle to live by it.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="eyebrow">A system you can use</div>
-    <h2>Build discipline that can survive an ordinary difficult day.</h2>
-    <p class="lead">The Disciplined Man is built around practical self-government: clear standards, repeatable habits and a way to return to the work when things do not go to plan.</p>
-    <div class="system-grid">
-      <article class="system-card">
-        <div class="system-number">01</div>
-        <h3>The Floor System</h3>
-        <p>Set a minimum you can still meet on a difficult day. Keep the habit alive without pretending every day will be your best day.</p>
-      </article>
-      <article class="system-card">
-        <div class="system-number">02</div>
-        <h3>The Worst Day Protocol</h3>
-        <p>Have a practical response ready for the days when your routine breaks down, so one difficult day does not decide what happens next.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-light" id="inside">
-  <div class="wrap inside-grid">
-    <div>
-      <div class="eyebrow">Inside the book</div>
-      <h2>12 chapters. Practical work. A standard to live by.</h2>
-      <p class="lead">Work through the foundations of self-government, from mastering your mind and building habits to protecting your attention and responding when days go wrong.</p>
-      <a class="btn" href="https://thebrav0.gumroad.com/l/lfwxxs" target="_blank" rel="noopener">GET THE BOOK ↗</a>
-    </div>
-    <ol class="inside-list">
-      <li><span>01</span> The Foundation</li>
-      <li><span>02</span> Morning Mastery</li>
-      <li><span>03</span> Master Your Mind</li>
-      <li><span>04</span> Build Habits That Last</li>
-      <li><span>05</span> Silence &amp; Solitude</li>
-      <li><span>06</span> Physical Discipline</li>
-      <li><span>07</span> Your Personal Code</li>
-      <li><span>08</span> Control Your Attention</li>
-      <li><span>09</span> Environment &amp; Your Circle</li>
-      <li><span>10</span> Night Discipline</li>
-      <li><span>11</span> Money &amp; Self-Government</li>
-      <li><span>12</span> When Days Go Wrong</li>
-    </ol>
-  </div>
-</section>
-
-<section class="proof-band">
-  <div class="wrap proof-grid">
-    <div>
-      <div class="eyebrow">Put the principles into practice</div>
-      <div class="proof-mark">30 DAYS</div>
-    </div>
-    <div>
-      <h2 style="font:clamp(2rem,4vw,3rem)/1.08 var(--serif);color:var(--white);letter-spacing:-.03em">The 30-Day Proof</h2>
-      <p class="proof-copy">The goal is not to finish the book feeling inspired. It is to take what you have learned and put it into practice. The 30-Day Proof gives you a structured period to begin keeping your word through daily action.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="eyebrow">The book at a glance</div>
-    <h2>A practical guide you can return to.</h2>
-    <p class="lead">Use the ideas, systems and exercises as working tools—not something you read once and leave behind.</p>
-    <div class="details">
-      <div class="detail"><strong>12</strong><span>Chapters</span></div>
-      <div class="detail"><strong>30 days</strong><span>Proof period</span></div>
-      <div class="detail"><strong>138 pages</strong><span>Digital book</span></div>
-      <div class="detail"><strong>PDF</strong><span>Digital format</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap">
-    <div class="eyebrow">The Disciplined Man · The Bravo</div>
-    <h2>Decide. Then keep your word.</h2>
-    <p>You do not need another promise that disappears when the week gets difficult. Start building a standard you can practise, one day at a time.</p>
-    <div class="actions">
-      <a class="btn" href="https://thebrav0.gumroad.com/l/lfwxxs" target="_blank" rel="noopener">GET THE BOOK ↗</a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap footer-row">
-    <span class="brand">THE BRAVO</span>
-    <span>Become stronger, wiser, more capable, and grounded in what matters.</span>
-    <span>© <span id="year">2026</span> The Bravo</span>
-  </div>
-</footer>
-
-<div class="floating-buy" role="region" aria-label="Get the book">
-  <div class="float-label">
-    <strong>THE DISCIPLINED MAN</strong>
-    <span>A Practical Guide to Self-Government</span>
-  </div>
-  <a class="btn" href="https://thebrav0.gumroad.com/l/lfwxxs" target="_blank" rel="noopener">GET THE BOOK ↗</a>
-</div>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+      <img class="book-img" src="data:image/jpeg;base64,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
