@@ -41,7 +41,7 @@
     }
     .header-note { color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
     .hero {
-      display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(42px, 7vw, 100px);
+      display: grid; grid-template-columns: 1fr; gap: clamp(42px, 7vw, 100px);
       align-items: center; padding: 72px 0 82px;
     }
     .eyebrow {
@@ -66,19 +66,6 @@
     }
     .button:hover { background: #292929; transform: translateY(-1px); }
     .micro { color: var(--muted); font-size: 11px; line-height: 1.5; }
-    .book-stage {
-      position: relative; display: flex; align-items: center; justify-content: center;
-      min-height: 500px; padding: 34px; border: 1px solid rgba(155,122,67,.25);
-      border-radius: 15px; background: linear-gradient(145deg, #fffdf8, #eee8dc);
-    }
-    .book-stage:before {
-      content: ""; position: absolute; inset: 14px; border: 1px solid rgba(155,122,67,.12);
-      border-radius: 10px; pointer-events: none;
-    }
-    .book-cover {
-      width: min(100%, 380px); max-height: 480px; object-fit: contain;
-      filter: drop-shadow(0 24px 24px rgba(0,0,0,.2)); position: relative;
-    }
     .section { padding: 72px 0; border-top: 1px solid var(--line); }
     .section-head { max-width: 650px; margin-bottom: 34px; }
     h2 { font: 500 clamp(34px, 4.2vw, 51px)/1.08 var(--serif); letter-spacing: -.035em; margin: 13px 0 14px; }
@@ -110,7 +97,7 @@
     .framework h3 { font: 500 23px/1.12 var(--serif); margin: 15px 0 11px; }
     .framework p { color: #5b574f; font-size: 13px; line-height: 1.7; margin: 0; }
     .product-panel {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center;
+      display: grid; grid-template-columns: 1fr; gap: 0; align-items: center;
       padding: clamp(28px, 5vw, 55px); border: 1px solid rgba(155,122,67,.28);
       border-radius: 13px; background: #eee8dc;
     }
@@ -133,18 +120,14 @@
       .shell { width: min(100% - 34px, 560px); }
       .site-header { height: 64px; }
       .header-note { font-size: 9px; letter-spacing: .08em; }
-      .hero { grid-template-columns: 1fr; gap: 30px; padding: 48px 0 56px; }
+      .hero { grid-template-columns: 1fr; gap: 0; padding: 48px 0 56px; }
       h1 { font-size: clamp(47px, 13vw, 66px); }
       .hero-copy { font-size: 14px; }
-      .book-stage { min-height: 350px; padding: 20px; }
-      .book-cover { max-height: 340px; width: min(100%, 285px); }
       .section { padding: 54px 0; }
       .benefit-grid { grid-template-columns: 1fr; }
       .frameworks { grid-template-columns: 1fr; }
       .framework { min-height: 0; }
-      .product-panel { grid-template-columns: 1fr; gap: 24px; padding: 25px 20px; }
-      .product-panel .book-stage { min-height: 290px; }
-      .product-panel .book-cover { max-height: 275px; }
+      .product-panel { grid-template-columns: 1fr; gap: 0; padding: 25px 20px; }
       .closing { padding: 62px 0 90px; }
       footer { padding-bottom: 95px; flex-direction: column; }
       .mobile-cta {
@@ -174,9 +157,6 @@
           <a class="button" href="https://thebravo.nardopay.com/i/thedisciplinedman" target="_blank" rel="noopener">Get the book</a>
           <span class="micro">Digital book · Instant access</span>
         </div>
-      </div>
-      <div class="book-stage">
-        <img class="book-cover" src="assets/the-disciplined-man-cover.png" alt="The Disciplined Man book cover by The Bravo">
       </div>
     </section>
 
@@ -241,9 +221,6 @@
           </div>
           <p class="micro">Instant digital access after purchase.</p>
           <a class="button" href="https://thebravo.nardopay.com/i/thedisciplinedman" target="_blank" rel="noopener">Purchase the book</a>
-        </div>
-        <div class="book-stage">
-          <img class="book-cover" src="assets/the-disciplined-man-cover.png" alt="The Disciplined Man digital book">
         </div>
       </div>
     </section>
